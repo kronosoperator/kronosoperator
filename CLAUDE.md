@@ -5,7 +5,7 @@
 
 ## Who This Is For
 
-**Ivan Robayo** — Colombian writer. The site is now **one single page**, radically minimal, in the voice he calls "la verdad, directa" (the truth, plainly). He writes *Quema Tu Dinero* (published, Amazon) and *El Archivo de Helios* (a sci-fi novel in progress — video on YouTube @archivoscifi, text on Substack; his main channel is @espiritualidadivan). Instagram `@ivan.remoto` exists but is NOT linked on the site (Ivan's ongoing decision).
+**Ivan Robayo** — Colombian writer. The site is now **one single page**, radically minimal, in the voice he calls "la verdad, directa" (the truth, plainly). He writes *Quema Tu Dinero* (published, Amazon) and *El Archivo de Helios* (a sci-fi novel in progress — video on YouTube @archivoscifi, text on Substack; his main channel is @experimentokronos). Instagram `@ivan.remoto` exists but is NOT linked on the site (Ivan's ongoing decision).
 
 **Identity (v10, 2026-09-28 — evolves; Ivan's latest word ALWAYS overrides this file):** Ivan dropped the AI-researcher framing entirely ("I decided to keep talking about the truth, not the ai researcher thing") and asked for a **Kapil Gupta approach** — radical minimalism, stark and aphoristic, one page, no explaining. Concretely:
 - **The whole site is index.html.** No nav, no separate category pages. Every other `.html` file is either a bare noindex redirect stub back to `/`, or has been deleted outright.
@@ -27,7 +27,7 @@
 - **secretos.html, programa.html** — already-retired stubs → `/`, unchanged this pivot.
 - If Ivan ever asks for a dedicated Libros or Acerca de page again, ask him first whether he wants the old multi-page structure back or something new — don't assume.
 
-**Allowed external destinations:** Substack (ivanrob.substack.com), YouTube @espiritualidadivan (El Archivo de Helios only — @historicoia is gone), Amazon (Quema Tu Dinero). **No Mercado Pago / payment links anywhere.** No Instagram for now.
+**Allowed external destinations:** Substack (ivanrob.substack.com), YouTube @experimentokronos (main channel) and @archivoscifi (El Archivo de Helios) — @historicoia is gone, Amazon (Quema Tu Dinero). **No Mercado Pago / payment links anywhere.** No Instagram for now.
 
 **Brand tone:** Stark, direct, unexplained. Kapil Gupta register — declarative statements, no persuasion, no hedging, no "let me tell you about myself" framing. If you're tempted to add a sentence explaining *why* something is true or *why* Ivan does what he does, cut it — the whole point of this voice is that it doesn't justify itself.
 
@@ -76,7 +76,7 @@
 
 1. **ivanro.com/ is the entire site.** One page. No funnel, no gate, no nav — just a stark statement, three terse links, a closing line.
 2. **Substack** carries the actual writing (essays if/when he publishes them, El Archivo de Helios in text).
-3. **YouTube (@espiritualidadivan)** carries El Archivo de Helios in video. @historicoia is gone — don't link it, don't mention it.
+3. **YouTube (@archivoscifi)** carries El Archivo de Helios in video; @experimentokronos is the main channel (renamed from the old espiritualidadivan handle, 2026-12-03). @historicoia is gone — don't link it, don't mention it.
 4. **Amazon** carries Quema Tu Dinero.
 5. **docs/ (remote-work guides) — DELETED 2026-10-11** at Ivan's request ("saca todo lo de trabajo remoto"). Do not rebuild.
 
@@ -109,7 +109,7 @@
 | Domain | https://www.ivanro.com | live, single page |
 | Substack | https://ivanrob.substack.com | linked |
 | YouTube (El Archivo de Helios, sci-fi channel) | https://www.youtube.com/@archivoscifi | linked from II. Libros, rel=me, JSON-LD, llms.txt (2026-10-11) |
-| YouTube (@espiritualidadivan) | https://www.youtube.com/@espiritualidadivan | Ivan's main channel: footer YouTube link + rel=me/sameAs. Helios specifically → @archivoscifi (Ivan, 2026-10-11) |
+| YouTube (@experimentokronos) | https://www.youtube.com/@experimentokronos | Ivan's main channel: footer YouTube link + rel=me/sameAs. Helios specifically → @archivoscifi (Ivan, 2026-10-11) |
 | YouTube (@historicoia, AI research) | — | REMOVED v10, do not re-add |
 | Book — Quema Tu Dinero | https://www.amazon.com/dp/B0DG4YMW9Q | linked |
 | Contact | navirobayo@gmail.com | on the single page |

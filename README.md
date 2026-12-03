@@ -4,7 +4,7 @@
 
 Sitio oficial de [ivanro.com](https://www.ivanro.com). 
 
-**Enlaces externos del sitio (lista completa):** [YouTube](https://www.youtube.com/@espiritualidadivan) · [Substack](https://ivanrob.substack.com) · [Amazon](https://www.amazon.com/dp/B0DG4YMW9Q). 
+**Enlaces externos del sitio (lista completa):** [YouTube](https://www.youtube.com/@experimentokronos) · [Substack](https://ivanrob.substack.com) · [Amazon](https://www.amazon.com/dp/B0DG4YMW9Q). 
 
 
 ## Coding Stats
